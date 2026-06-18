@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+        display: flex;
+        height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    button{
+        background-color: rgb(147, 32, 201);
+        color: rgb(240, 248, 255);
+        padding:10px 20px;
+        justify-content: space-between;
+        margin: 10px ;
+        border: 2px solid white;
+        font-size: 15px;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+    button:hover{
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+    <h1>How are you feeling today?</h1>
+    
+    <button id="Happy">Happy</button>
+    <button id="Sad">Sad</button>
+    <button id="Excited">Excited</button>
+    <div id="emoji"></div>
+    <script>
+        document.getElementById("Happy").addEventListener
+        ("click",function()
+    {
+        document.body.style.backgroundColor="lightblue";
+        document.getElementById("emoji").innerHTML=":)";
+    })
+
+    document.getElementById("Sad").addEventListener
+        ("click",function()
+    {
+        document.body.style.backgroundColor="gray";
+        document.getElementById("emoji").innerHTML=":(";
+    })
+    document.getElementById("Excited").addEventListener
+        ("click",function()
+    {
+        document.body.style.backgroundColor="pink";
+        document.getElementById("emoji").innerHTML=":)))";
+    })
+    </script>
+
+</body>
+</html>
